@@ -20,5 +20,5 @@ _GitHub Changes_
 - Added a new footer under change log.
 > If you would like to learn more about upcoming features in unstable releases, go here: https://github.com/dangar202/Catopia-Early-Access/wiki/Planned-Improvements
 
-If you would like to report a bug, suggest a change, etc, go here: https://github.com/dangar202/Catopia-Early-Access/issues // Note: This is an unstable version, please tag issues for this version with "Unstable" and "v1.6". (This requires you to be signed into GitHub)
+>If you would like to report a bug, suggest a change, etc, go here: https://github.com/dangar202/Catopia-Early-Access/issues // Note: This is an unstable version, please tag issues for this version with "Unstable" and "v1.6". (This requires you to be signed into GitHub)
 ***

@@ -2,7 +2,7 @@
 # Catopia - Planned Improvements
 ***
 ### February
-v1.6 // The Inventory Update (2/24/2019)
+v1.7 // The Inventory Update (2/24/2019)
 * Inventory
 * Water now has waterlines around landscapes.
 * Pausing now plays a sound effect.

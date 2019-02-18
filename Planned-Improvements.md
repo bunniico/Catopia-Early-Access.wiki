@@ -3,7 +3,9 @@
 v1.2.0 // The Inventory Update (2/24/2019)
 Inventory
 
-============
+
+***
+
 v1.2.1 (3/3/2019)
 New Item: Path
 Block/Tile placement system
@@ -28,7 +30,8 @@ Language Select
 Music Toggle
 Fullscreen Toggle
 
-===========
+***
+
 
 v1.5.0 // The Quiet Update
 Pause Menu: Volume Sliders for music and SFX.

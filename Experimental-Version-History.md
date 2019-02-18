@@ -9,11 +9,11 @@ Released on: 2/18/2019 @ 3:30 PM.
 
 Changes:
 * Water now has waterlines around landscapes.
-*     Pausing now plays a sound effect.
-*     Pausing now fades the music so it's a bit quieter on your eardrums.
-*     The game has a little icon on your desktop now!
-*     The game has a banner when you start it up now.
-*     The Roth Games logo now shows on the startup screen!
+* Pausing now plays a sound effect.
+* Pausing now fades the music so it's a bit quieter on your eardrums.
+* The game has a little icon on your desktop now!
+* The game has a banner when you start it up now.
+* The Roth Games logo now shows on the startup screen!
 
 _GitHub Changes_
 - Added a new branch called "Unstable Releases"

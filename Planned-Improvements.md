@@ -1,10 +1,13 @@
 **Notice: This list is also pinned on issues.**
 # Catopia - Planned Improvements
+***
+### February
 v1.2.0 // The Inventory Update (2/24/2019)
 Inventory
 
 
 ***
+### March
 
 v1.2.1 (3/3/2019)
 * New Item: Path

@@ -2,8 +2,10 @@
 # Catopia - Planned Improvements
 ***
 ### February
-v1.7 // The Inventory Update (2/24/2019)
+v1.9 // The Inventory Update (2/24/2019)
 * Inventory
+* A new look for the "Exit" button.
+* A new look for the "Resume" button.
 * [Water now has waterlines around landscapes.]
 * [Pausing now plays a sound effect.]
 * [Pausing now fades the music so it's a bit quieter on your eardrums.]

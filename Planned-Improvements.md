@@ -9,6 +9,7 @@ v1.6 // The Inventory Update (2/24/2019)
 * Pausing now fades the music so it's a bit quieter on your eardrums.
 * The game has a little icon on your desktop now!
 * The game has a banner when you start it up now.
+* The Roth Games logo now shows on the startup screen!
 
 
 

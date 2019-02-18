@@ -1,2 +1,2 @@
 
-Catopia, Copyright 2019
+Catopia, Copyright 2019 Roth Games

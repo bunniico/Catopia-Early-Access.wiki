@@ -4,6 +4,7 @@
 ### February
 v1.2.0 // The Inventory Update (2/24/2019)
 Inventory
+Water now has waterlines around landscapes.
 
 
 ***

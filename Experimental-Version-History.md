@@ -9,6 +9,7 @@ Released on: 2/19/2019 @ 9:03 PM
 * Collision hitboxes are more crisp now. Very nice.
 * The basic UI of the inventory is setup! Press E to open it, it is not interactable at the moment.
 * New shading engine!
+* Ratios that aren't 16:9 now function correctly in-game.
 
 **Version PRE1.2**
 (Formerly PRE1.6)

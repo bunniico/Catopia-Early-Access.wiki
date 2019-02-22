@@ -17,8 +17,8 @@
 
 * = Walking speed increased by 200%.
 
-* - Fixed a bug that caused collision boxes in certain places to be inaccurate.
-* - Fixed a bug that caused the game to appear incorrectly on screens that do not have a 16:9 aspect ratio.
+* \- Fixed a bug that caused collision boxes in certain places to be inaccurate.
+* \- Fixed a bug that caused the game to appear incorrectly on screens that do not have a 16:9 aspect ratio.
 
 
 

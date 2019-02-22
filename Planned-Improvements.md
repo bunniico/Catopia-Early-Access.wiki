@@ -9,4 +9,6 @@ v1.6 (2/24/2019)
 * [The game has a little icon on your desktop now!]
 * [The game has a banner when you start it up now.]
 * [The Roth Games logo now shows on the startup screen!]
-v3.0 (3/3/2019)
+* Walking now plays a footstep sound effect.
+* You can open the inventory with "E".
+* Walking speed increased by 200%.

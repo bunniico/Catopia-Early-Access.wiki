@@ -1,17 +1,19 @@
 # Catopia - Planned Improvements
+
 ***
+
 ### February
 ## v1.6 (2/24/2019)
 
-*+ Waterlines around landscapes
-*+ Pausing plays a sound effect
-*+ Pausing fades music
-*+ Desktop Icons
-*+ Startup Manager Banner
-*+ Logos during startup
-*+ Inventory UI // You can open it with "E".
-*+ Shadows
-*+ Walking plays a footstep sound effect
+* + Waterlines around landscapes
+* + Pausing plays a sound effect
+* + Pausing fades music
+* + Desktop Icons
+* + Startup Manager Banner
+* + Logos during startup
+* + Inventory UI // You can open it with "E".
+* + Shadows
+* + Walking plays a footstep sound effect
 
 * = Walking speed increased by 200%.
 

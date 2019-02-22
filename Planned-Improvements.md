@@ -3,7 +3,7 @@
 ***
 
 ### February
-## v1.6 (2/24/2019)
+## v1.7 (2/24/2019)
 
 **Additions**
 *  \+ Waterlines around landscapes
